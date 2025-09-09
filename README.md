@@ -78,8 +78,8 @@ GND      -> GND
 ```
 ESP32-S3    VL53L0X
 --------    -------
-GPIO 21  -> SDA
-GPIO 22  -> SCL
+GPIO 20  -> SDA
+GPIO 21  -> SCL
 3.3V     -> VIN
 GND      -> GND
 ```
