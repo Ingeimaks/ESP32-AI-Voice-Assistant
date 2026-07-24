@@ -37,7 +37,7 @@
 - **ToF Sensor**: VL53L0X (optional)
 
 ## 🛒 Materials and Purchase Links
-
+In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei. - As an Amazon Associate, I earn from qualifying purchases.
 ### 📦 Required Components
 - **ESP32-S3**: [Buy on Amazon](https://amzn.to/4oZGXWk)
 - **INMP441 Microphone**: [Buy on Amazon](https://amzn.to/3HO15Ko)
